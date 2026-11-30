@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Goytacazes FC Form</h1>
+    <p id="description">Thank you for supporting our club; now we need your feedback regarding our team.</p>
+    <form id="survey-form">
+      <div>
+        <label for="name" id="name-label">Name:</label>
+        <input type="text" id="name" nome="name" 
+required placeholder="Jhon E. T. Thomppson">
+      </div>
+      <div>
+        <label for="email"  id="email-label">Email:</label>
+        <input type="email" id="email" nome="email" 
+required placeholder="Jhonett@gmail.com">
+      </div>
+      <div>
+        <label for="number" id="number-label">Age(optional):</label>
+        <input type="number" id="number" nome="email" 
+required min="5" max="80" placeholder="25">
+      </div>
+      <div>
+        <p>Which option best describes the team's performance this year?</p>
+        <select id="dropdown">
+          <option velue="">Select your option</options>
+          <option velue="Terrible">Terrible</options>
+          <option value="Bad">Bad</option>
+          <option value="Fair">Fair</option>
+          <option value="Good">Good</option>
+          <option value="Great">Great</option>
+          <option value="Excellent">Excellent</option>
+        </select>
+      </div>
+      <div>
+        <p>How often do you watch our games?</p>
+        <input type="radio" value="Always" id="always" name="watchFrequency">
+        <label for="sempre">Always</label>
+        <input type="radio" value="Sometimes" id="sometimes" name="watchFrequency">
+        <label for="sempre">Sometimes</label>
+        <input type="radio" value="Never" id="never" name="watchFrequency">
+        <label for="never">Never</label>
+      </div>
+        <div>
+          <p>Among the titles we’ve won, which one did you like the most?</p>
+          <select id="dropdown">
+          <option velue="" readingonly>Select your option</options>
+          <option velue="liga-nacional">Liga Nacional</options>
+          <option value=" liga-contimental"> Liga Contimental</option>
+          <option value="copa-nacional">Copa Nacional</option>
+          <option value="Mundial-de-clubs">Mundial de Clubs</option>
+        </select>
+        </div>
+        <div>
+          <p>What would you like to see improved? (Check all that apply)</p>
+          <input type="checkbox" id="midfield" name="midfield" value="Midfield">
+          <label for="midfield">Midfield</label>
+          <input type="checkbox" id="attack" name="attack" value="Attack">
+          <label for="attack">Attack</label>
+          <input type="checkbox" id="center-back" name="center-back" value="Center-back">
+          <label for="center-back">Center-back</label>
+          <input type="checkbox" id="goalkeeper" name="goalkeeper" value="Goalkeeper">
+          <label for="goalkeeper">Goalkeeper</label>
+        </div>
+        <div>
+          <p>Any comments or suggestions?</p>
+          <textarea id="menssage" name="menssage" rows="5" cols="30" required placeholder="Enter your comment here..."></textarea>
+        </div>
+        <button id="submit">Submit</button>
+    </form>
+  </body>
+</html>
